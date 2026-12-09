@@ -87,7 +87,7 @@ jobs:
 
   commit:
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: peak-ubuntu-24.04-4
     steps:
       - name: Checkout preprint
         uses: actions/checkout@v4
