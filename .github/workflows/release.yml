@@ -115,7 +115,7 @@ jobs:
     name: Publish npm
     needs: [check-release, build]
     if: needs.check-release.outputs.should_release == 'true'
-    runs-on: peak-ubuntu-24.04-4
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     environment: Release
     permissions:
